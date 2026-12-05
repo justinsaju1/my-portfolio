@@ -6,294 +6,90 @@
     <title>Welcome · Justin</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Caveat+Brush&family=DM+Sans:wght@400;600&display=swap">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="onepage">
+<body>
+    <div class="page-wipe" aria-hidden="true"><span class="page-wipe-label">JUSTIN®</span></div>
     <header id="nav"></header>
 
     <main>
-        <section id="home" class="pg wrap">
-            <i data-d="star" style="--x:2%;--y:4%;--s:70px;--c:var(--yellow);--r:-12deg"></i>
-            <i data-d="spark" style="--x:90%;--y:8%;--s:60px;--c:var(--teal);--r:0deg"></i>
-            <i data-d="heart" style="--x:48%;--y:86%;--s:54px;--c:var(--pink);--r:10deg"></i>
-            <i data-d="squig" style="--x:4%;--y:88%;--s:120px;--c:var(--blue);--r:0deg"></i>
+        <section class="hero wrap">
+            <div class="hero-meta">
+                <p class="meta">An insight into my work, ideas and journey...</p>
+                <p class="meta">KOCHI, IN <span class="dot"></span> 2026</p>
+            </div>
 
-            <div class="hero">
-                <div class="rv">
-                    <p class="hand" style="transform:rotate(-3deg)">A little peek into my world...</p>
-                    <h1 class="name">JUSTIN</h1>
-
-                    <div class="paper" style="--p:#fff;--rot:1.5deg;margin:22px 0">
-                        <span class="tape"></span>
-                        <p>I'm Justin, driven by curiosity, continuous learning, and a passion for exploring new ideas and technologies.</p>
+            <div class="hero-stage">
+                <h1 class="hero-name">JUSTIN</h1>
+                <figure class="hero-portrait reveal">
+                    <div class="portrait-frame">
+                        <img src="images/portrait.jpg" alt="Justin portrait">
                     </div>
+                    <figcaption class="portrait-caption">
+                        <span>hi, that's me!</span>
+                        <!-- <span>hello!</span> -->
+                    </figcaption>
+                </figure>
+            </div>
 
-                    <span class="tag" style="--c:var(--yellow)">Curious mind</span>
-                    <span class="tag" style="--c:var(--teal);--rot:2deg">Football lover</span>
-                    <span class="tag" style="--c:var(--pink);--rot:-3deg">Music enthusiast</span>
-                    <span class="tag" style="--c:var(--orange);--rot:1deg">People person</span>
-
-                    <p style="margin-top:26px">
-                        <a class="btn" href="about.html">Come explore my story</a>
-                        <span style="position:relative;display:inline-block;width:90px;height:50px;vertical-align:middle">
-                            <i data-d="arrow" style="--x:0;--y:-20px;--s:80px;--c:var(--teal);--r:10deg"></i>
-                        </span>
-                    </p>
+            <div class="hero-bottom">
+                <div>
+                    <p class="hero-intro reveal">I'm Justin, driven by curiosity, continuous learning, and a passion for exploring new ideas and technologies.</p>
+                    <a class="hero-cta reveal" href="about.html">Come explore my story <span aria-hidden="true">↗</span></a>
                 </div>
-
-                <div class="photo rv" style="--rot:3deg">
-                    <div style="position:absolute;inset:-8% -10% -6% -4%;background:var(--blue);border-radius:58% 42% 61% 39%/44% 55% 45% 56%;z-index:-1"></div>
-                    <div style="position:absolute;inset:6% -14% -10% 10%;background:var(--orange);border-radius:42% 58% 39% 61%/55% 44% 56% 45%;z-index:-2"></div>
-
-                    <div class="polaroid" style="width:100%;--rot:-2deg">
-                        <span class="tape"></span>
-                        <img src="images/portrait.jpg" alt="Justin portrait" style="aspect-ratio:4/5;object-position:center 22%;border-radius:6px">
-                        <figcaption>hi, that's me!</figcaption>
-                    </div>
-
-                    <span class="sticker" style="position:absolute;right:-18px;bottom:-24px;--c:var(--teal)">hello!</span>
-                </div>
-            </div>
-        </section>
-
-        <section id="about" class="pg wrap">
-            <i data-d="star" style="--x:92%;--y:2%;--s:56px;--c:var(--pink);--r:0deg"></i>
-
-            <h1 class="big">SO... WHO IS JUSTIN?</h1>
-            <p class="hand" style="margin-top:12px">scroll down, the story follows the dotted line</p>
-
-            <div class="paper rv" style="--p:#fff;--rot:-2deg;display:inline-block;margin-top:22px;padding:14px 26px;border:3px dashed var(--pink)">
-                <span class="tape" style="--tr:3deg"></span>
-                <p class="hand" style="color:var(--ink);margin:0">
-                    Justin P Saju<br>
-                </p>
-                <span class="sticker" style="position:absolute;right:-34px;top:-22px;--s:70px;--c:var(--teal);font-size:.9rem">
-                    from<br>
-                    Kochi
-                </span>
+              <!--  <ul class="hero-tags reveal">
+                    <li class="tag">Curious mind</li>
+                    <li class="tag">Football lover</li>
+                    <li class="tag">Music enthusiast</li>
+                    <li class="tag">People person</li>
+                </ul>
+                -->
             </div>
 
-            <div class="tl">
-                <div class="ms">
-                    <div class="polaroid rv" style="--rot:-5deg">
-                        <span class="tape"></span>
-                        <img src="images/childhood.jpg" alt="Childhood photo of Justin" style="object-position:center 20%">
-                        <figcaption>tiny me</figcaption>
-                    </div>
-
-                    <div class="paper rv" style="--p:var(--yellow);--rot:1.5deg;--c:var(--pink)">
-                        <h2>Childhood</h2>
-                        <p>My aspiration was to become a computer engineer while also owning and running a candy shop.</p>
-                        <p>My childhood memories of using a computer revolve around drawing pictures and typing names in the school computer lab.</p>
-                        <span class="sticker" style="position:absolute;right:-20px;top:-26px;--c:var(--pink)">sweet!</span>
-                    </div>
-                </div>
-
-                <div class="ms">
-                    <div class="paper torn rv" style="--p:var(--teal);--rot:-1.5deg">
-                        <h2 style="color:#fff">School</h2>
-                        <p>Friendly, fun-loving, and always on the move! From sports and church activities to competitions, studies, and endless memories with friends.</p>
-                    </div>
-
-                    <div class="rv" style="position:relative;min-height:200px">
-                        <i data-d="smile" style="--x:10%;--y:0%;--s:90px;--c:var(--yellow);--r:-8deg"></i>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills" class="pg wrap">
-            <i data-d="star" style="--x:90%;--y:1%;--s:60px;--c:var(--teal);--r:10deg"></i>
-            <i data-d="spark" style="--x:2%;--y:5%;--s:50px;--c:var(--pink);--r:-8deg"></i>
-
-            <h1 class="big">SKILLS &amp; PROJECTS!</h1>
-            <p class="hand" style="margin-top:12px">the toolbox I reach for &amp; things I've built</p>
-
-            <div class="cols">
-                <article class="paper notebook rv" style="--rot:-1.5deg">
-                    <span class="tape"></span>
-                    <h2 style="color:var(--blue)">Languages</h2>
-                    <div class="skill-tags">
-                        <span class="tag sm" style="--c:var(--yellow);--rot:-2deg">Python</span>
-                        <span class="tag sm" style="--c:var(--teal);--rot:2deg">C</span>
-                        <span class="tag sm" style="--c:#ffc2dc;--rot:-1deg">JavaScript</span>
-                        <span class="tag sm" style="--c:var(--orange);--rot:1.5deg">HTML5 &amp; CSS3</span>
-                        <span class="tag sm" style="--c:var(--cream);--rot:-2deg">SQL</span>
-                    </div>
-                </article>
-
-                <article class="paper graph rv" style="--rot:1.5deg">
-                    <span class="tape" style="--tr:5deg"></span>
-                    <h2 style="color:var(--pink)">Frameworks &amp; AI</h2>
-                    <div class="skill-tags">
-                        <span class="tag sm" style="--c:var(--orange);--rot:1deg">Flask</span>
-                        <span class="tag sm" style="--c:var(--cream);--rot:-1deg">Streamlit</span>
-                        <span class="tag sm" style="--c:var(--yellow);--rot:2deg">OpenCV</span>
-                    </div>
-                </article>
-
-                <article class="paper torn rv" style="--p:var(--yellow);--rot:-1deg">
-                    <h2>Data &amp; Systems</h2>
-                    <div class="skill-tags">
-                        <span class="tag sm" style="--c:#fff;--rot:-2deg">PostgreSQL</span>
-                        <span class="tag sm" style="--c:var(--teal);--rot:1.5deg">REST APIs</span>
-                        <span class="tag sm" style="--c:#ffc2dc;--rot:-1deg">Computer Vision</span>
-                        <span class="tag sm" style="--c:var(--orange);--rot:2deg">Full-Stack Web</span>
-                    </div>
-                    <span class="sticker" style="position:absolute;right:8px;top:-14px;--s:74px;--c:var(--teal);font-size:.95rem">build!</span>
-                </article>
-            </div>
-        </section>
-
-        <section id="projects" class="pg wrap">
-            <p class="hand rv" style="text-align:center;margin-top:10px">featured projects, pinned to the board</p>
-
-            <div class="cols">
-                <article class="paper proj-card rv" style="--p:#fff;--rot:-1.5deg">
-                    <span class="tape"></span>
-                    <span class="sticker" style="position:absolute;right:-16px;top:-22px;--s:72px;--c:var(--pink);color:#fff;font-size:.9rem">AI / CV</span>
-                    <h2 style="color:var(--blue)">AI Attendance System</h2>
-                    <p>Real-time facial detection and recognition attendance platform built on a client-server architecture. Uses OpenCV (Haar Cascade &amp; facial encodings) with Flask REST APIs, a Streamlit dashboard for teachers and admins, and PostgreSQL with time-bound edit logs.</p>
-                    <div class="skill-tags">
-                        <span class="tag sm" style="--c:var(--yellow)">Python</span>
-                        <span class="tag sm" style="--c:var(--teal)">OpenCV</span>
-                        <span class="tag sm" style="--c:#ffc2dc">Flask</span>
-                        <span class="tag sm" style="--c:var(--orange)">Streamlit</span>
-                        <span class="tag sm" style="--c:var(--cream)">PostgreSQL</span>
-                    </div>
-                </article>
-
-                <article class="paper notebook proj-card rv" style="--rot:1.5deg">
-                    <span class="tape" style="--tr:4deg"></span>
-                    <span class="sticker" style="position:absolute;right:-16px;top:-22px;--s:72px;--c:var(--teal);font-size:.95rem">Web</span>
-                    <h2 style="color:var(--pink)">Reliable Roots</h2>
-                    <p>Home-services booking website connecting households with trusted local service providers, focused on simple service discovery, clean UI, and smooth booking workflows.</p>
-                    <div class="skill-tags">
-                        <span class="tag sm" style="--c:var(--yellow)">HTML5</span>
-                        <span class="tag sm" style="--c:var(--teal)">CSS3</span>
-                        <span class="tag sm" style="--c:#ffc2dc">JavaScript</span>
-                        <span class="tag sm" style="--c:var(--orange)">Web App</span>
-                    </div>
-                </article>
-
-                <article class="paper torn proj-card rv" style="--p:#ffe4f0;--rot:-1deg">
-                    <span class="sticker" style="position:absolute;right:10px;top:-12px;--s:72px;--c:var(--orange);font-size:.95rem">Live!</span>
-                    <h2 style="color:var(--orange)">Scrapbook Portfolio</h2>
-                    <p>This very website—a retro-pop, hand-crafted multi-page personal portfolio with a custom cosmic night-sky SVG backdrop, scroll-animated dotted timeline, and zero external frameworks.</p>
-                    <div class="skill-tags">
-                        <span class="tag sm" style="--c:var(--yellow)">HTML5</span>
-                        <span class="tag sm" style="--c:var(--teal)">CSS3</span>
-                        <span class="tag sm" style="--c:#fff">Vanilla JS</span>
-                        <span class="tag sm" style="--c:var(--cream)">SVG</span>
-                    </div>
-                </article>
-            </div>
-
-            <div class="rv" style="text-align:center;margin-top:46px;display:flex;gap:18px;flex-wrap:wrap;justify-content:center">
-                <a class="btn" href="https://github.com/justinsaju1" target="_blank" rel="noopener noreferrer">See more on GitHub</a>
-                <a class="btn" href="contact.html" style="background:var(--teal);color:var(--ink)">Let's collaborate</a>
-            </div>
-        </section>
-
-        <section id="experience" class="pg wrap">
-            <h2 class="big">EXPERIENCE</h2>
-
-            <div class="tl">
-                <div class="ms">
-                    <div class="paper rv" style="--p:#ffe4f0;--rot:2deg">
-                        <h2 style="color:var(--orange)">Projects</h2>
-                        <p>Exploring ideas, experimenting, building applications and learning from every new experience.</p>
-                    </div>
-
-                    <div class="rv" style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center">
-                        <div class="paper" style="--p:var(--yellow);--rot:-4deg;width:150px;padding:14px;font:1.3rem var(--hand)">project #1 ai attendance system</div>
-                        <div class="paper" style="--p:var(--teal);--rot:5deg;width:150px;padding:14px;font:1.3rem var(--hand)">project #2 home-service website</div>
-                    </div>
-                </div>
-
-                <div class="ms">
-                    <div class="paper torn rv" style="--p:var(--yellow);--rot:-1deg">
-                        <h2>Present</h2>
-                        <p><b>Aspiring Software Developer.</b> I'm into useful applications, complex systems, innovative products and learning that never stops.</p>
-                    </div>
-
-                    <div class="rv" style="text-align:center">
-                        <i data-d="spark" style="--x:40%;--y:10%;--s:90px;--c:var(--pink);--r:0deg"></i>
-                        <a class="btn" href="projects.html" style="margin-top:60px">See my skills &amp; projects</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="education" class="pg wrap">
-            <h2 class="big">EDUCATION</h2>
-
-            <div class="tl">
-                <div class="ms">
-                    <div class="paper notebook rv" style="--rot:1deg">
-                        <span class="tape"></span>
-                        <h2 style="color:var(--blue)">Bachelor of Computer Applications</h2>
-                        <p>A real interest in computers and where they can take a career. Then came C programming, and I enjoyed solving problems with it. Soon I got curious about AI and how it's used in the real world.</p>
-                    </div>
-
-                    <div class="rv" style="text-align:center">
-                        <span class="sticker" style="--s:130px;--c:var(--orange);font-size:2rem">{ C }</span>
-                        <span class="sticker" style="--c:var(--teal);--rot:-10deg">AI?</span>
-                    </div>
-                </div>
-
-                <div class="ms">
-                    <div class="rv" style="text-align:center">
-                        <span class="sticker" style="--s:140px;--c:var(--pink);font-size:2rem;color:#fff">MCA</span>
-                    </div>
-
-                    <div class="paper graph rv" style="--rot:-1deg; order:2">
-                        <span class="tape"></span>
-                        <h2 style="color:var(--pink)">Master of Computer Applications</h2>
-                        <p>I chose postgraduate study to deepen my computer science knowledge, explore advanced technologies and sharpen my practical development skills. I'm pursuing it right now.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="pg wrap">
-            <i data-d="star" style="--x:2%;--y:2%;--s:60px;--c:var(--orange);--r:0deg"></i>
-            <i data-d="spark" style="--x:92%;--y:6%;--s:56px;--c:var(--pink);--r:0deg"></i>
-
-            <h1 class="big">HEY, LET'S CONNECT!</h1>
-
-            <div class="paper notebook rv" style="--rot:-1deg;max-width:560px;margin:30px 0">
-                <span class="tape"></span>
-                <p class="hand">Got an idea, a project or just want to talk football and music? Say hi, I'd love to hear from you!</p>
-            </div>
-
-            <div class="cols">
-                <a class="contact-card paper rv" href="mailto:justinpsaju01@gmail.com" style="--p:var(--yellow);--rot:-2deg">
-                    <span class="tape"></span>
-                    <h2>Email</h2>
-                    <p>justinpsaju01@gmail.com</p>
+            <nav class="hero-index reveal" aria-label="Sections">
+                <a class="index-row" href="about.html">
+                    <span class="no">01</span>
+                    <span class="label">About</span>
+                    <span class="kind">Story</span>
+                    <span class="go" aria-hidden="true">↗</span>
                 </a>
-
-                <a class="contact-card paper rv" href="https://www.linkedin.com/in/justin-p-saju/" target="_blank" rel="noopener noreferrer" style="--p:var(--teal);--rot:2deg">
-                    <span class="tape"></span>
-                    <h2>LinkedIn</h2>
-                    <p>linkedin.com/in/justin-p-saju</p>
+                <a class="index-row" href="projects.html">
+                    <span class="no">02</span>
+                    <span class="label">Skills &amp; Projects</span>
+                    <span class="kind">Work</span>
+                    <span class="go" aria-hidden="true">↗</span>
                 </a>
-
-                <a class="contact-card paper rv" href="https://github.com/justinsaju1" target="_blank" rel="noopener noreferrer" style="--p:#ffc2dc;--rot:-1.5deg">
-                    <span class="tape"></span>
-                    <h2>GitHub</h2>
-                    <p>github.com/justinsaju1</p>
+                <a class="index-row" href="offscreen.html">
+                    <span class="no">03</span>
+                    <span class="label">Off Screen</span>
+                    <span class="kind">Life</span>
+                    <span class="go" aria-hidden="true">↗</span>
                 </a>
-            </div>
-
-            <p class="big rv" style="font-size:clamp(2rem,6vw,3.6rem);text-align:center;color:var(--pink)">Thanks for stopping by!</p>
+                <a class="index-row" href="contact.html">
+                    <span class="no">04</span>
+                    <span class="label">Contact</span>
+                    <span class="kind">Say hi</span>
+                    <span class="go" aria-hidden="true">↗</span>
+                </a>
+            </nav>
         </section>
+
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <span>Curious mind</span><span>Football lover</span><span>Music enthusiast</span><span>People person</span>
+                <span>Curious mind</span><span>Football lover</span><span>Music enthusiast</span><span>People person</span>
+            </div>
+        </div>
     </main>
 
-    <footer class="wrap" style="text-align:center;padding:20px 0 40px">
-        <span class="hand">Turning ideas into digital experiences.</span>
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <span>Turning ideas into digital experiences.</span>
+            <a href="index.html">JUSTIN / KOCHI, IN</a>
+            <a href="#">BACK TO TOP ↑</a>
+        </div>
     </footer>
 
     <script src="js/main.js"></script>

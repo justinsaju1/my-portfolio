@@ -6,108 +6,263 @@
     <title>Skills &amp; Projects · Justin</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Caveat+Brush&family=DM+Sans:wght@400;600&display=swap">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <div class="page-wipe" aria-hidden="true"><span class="page-wipe-label">JUSTIN®</span></div>
     <header id="nav"></header>
 
     <main>
-        <section class="pg wrap">
-            <i data-d="star" style="--x:90%;--y:1%;--s:60px;--c:var(--teal);--r:10deg"></i>
-            <i data-d="spark" style="--x:2%;--y:5%;--s:50px;--c:var(--pink);--r:-8deg"></i>
+        <section class="page-head wrap">
+            <div class="page-meta">
+                <p class="meta">02 / WORK</p>
+                <p class="meta">TOOLBOX + SELECTED PROJECTS</p>
+            </div>
+            <h1 class="page-title reveal">SKILLS &amp; PROJECTS!</h1>
+            <p class="page-lede reveal">the toolbox I reach for &amp; things I've built</p>
+        </section>
 
-            <h1 class="big">SKILLS &amp; PROJECTS!</h1>
-            <p class="hand" style="margin-top:12px">the toolbox I reach for &amp; things I've built</p>
+        <section class="work-layout wrap">
+            <div class="skills-col">
+                <div class="section-head reveal">
+                    <h2>Toolbox</h2>
+                    <span class="meta">12 entries</span>
+                </div>
 
-            <div class="cols">
-                <article class="paper notebook rv" style="--rot:-1.5deg">
-                    <span class="tape"></span>
-                    <h2 style="color:var(--blue)">Languages</h2>
-                    <div class="skill-tags">
-                        <span class="tag sm" style="--c:var(--yellow);--rot:-2deg">Python</span>
-                        <span class="tag sm" style="--c:var(--teal);--rot:2deg">C</span>
-                        <span class="tag sm" style="--c:#ffc2dc;--rot:-1deg">JavaScript</span>
-                        <span class="tag sm" style="--c:var(--orange);--rot:1.5deg">HTML5 &amp; CSS3</span>
-                        <span class="tag sm" style="--c:var(--cream);--rot:-2deg">SQL</span>
+                <div class="skill-group reveal">
+                    <p class="skill-group-label">Languages</p>
+                    <div class="skill-grid">
+                        <button class="skill" type="button" data-filter="python">
+                            <img src="images/icons/python.svg" alt="" aria-hidden="true"> Python
+                        </button>
+                        <button class="skill" type="button" data-filter="c">
+                            <img src="images/icons/c.svg" alt="" aria-hidden="true"> C
+                        </button>
+                        <button class="skill" type="button" data-filter="javascript">
+                            <img src="images/icons/javascript.svg" alt="" aria-hidden="true"> JavaScript
+                        </button>
+                        <button class="skill" type="button" data-filter="html5">
+                            <img src="images/icons/html5.svg" alt="" aria-hidden="true"><img src="images/icons/css3.svg" alt="" aria-hidden="true"> HTML5 &amp; CSS3
+                        </button>
+                        <button class="skill" type="button" data-filter="sql">
+                            <img src="images/icons/sqlite.svg" alt="" aria-hidden="true"> SQL
+                        </button>
                     </div>
-                </article>
+                </div>
 
-                <article class="paper graph rv" style="--rot:1.5deg">
-                    <span class="tape" style="--tr:5deg"></span>
-                    <h2 style="color:var(--pink)">Frameworks &amp; AI</h2>
-                    <div class="skill-tags">
-                        <span class="tag sm" style="--c:var(--orange);--rot:1deg">Flask</span>
-                        <span class="tag sm" style="--c:var(--cream);--rot:-1deg">Streamlit</span>
-                        <span class="tag sm" style="--c:var(--yellow);--rot:2deg">OpenCV</span>
+                <div class="skill-group reveal">
+                    <p class="skill-group-label">Frameworks &amp; AI</p>
+                    <div class="skill-grid">
+                        <button class="skill" type="button" data-filter="flask">
+                            <img src="images/icons/flask.svg" alt="" aria-hidden="true"> Flask
+                        </button>
+                        <button class="skill" type="button" data-filter="streamlit">
+                            <img src="images/icons/streamlit.svg" alt="" aria-hidden="true"> Streamlit
+                        </button>
+                        <button class="skill" type="button" data-filter="opencv">
+                            <img src="images/icons/opencv.svg" alt="" aria-hidden="true"> OpenCV
+                        </button>
                     </div>
-                </article>
+                </div>
 
-                <article class="paper torn rv" style="--p:var(--yellow);--rot:-1deg">
-                    <h2>Data &amp; Systems</h2>
-                    <div class="skill-tags">
-                        <span class="tag sm" style="--c:#fff;--rot:-2deg">PostgreSQL</span>
-                        <span class="tag sm" style="--c:var(--teal);--rot:1.5deg">REST APIs</span>
-                        <span class="tag sm" style="--c:#ffc2dc;--rot:-1deg">Computer Vision</span>
-                        <span class="tag sm" style="--c:var(--orange);--rot:2deg">Full-Stack Web</span>
+                <div class="skill-group reveal">
+                    <p class="skill-group-label">Data &amp; Systems</p>
+                    <div class="skill-grid">
+                        <button class="skill" type="button" data-filter="postgresql">
+                            <img src="images/icons/postgresql.svg" alt="" aria-hidden="true"> PostgreSQL
+                        </button>
+                        <button class="skill" type="button" data-filter="rest">
+                            <img src="images/icons/swagger.svg" alt="" aria-hidden="true"> REST APIs
+                        </button>
+                        <button class="skill" type="button" data-filter="vision">
+                            <img src="images/icons/vision.svg" alt="" aria-hidden="true"> Computer Vision
+                        </button>
+                        <button class="skill" type="button" data-filter="fullstack">
+                            <img src="images/icons/fullstack.svg" alt="" aria-hidden="true"> Full-Stack Web
+                        </button>
                     </div>
-                    <span class="sticker" style="position:absolute;right:8px;top:-14px;--s:74px;--c:var(--teal);font-size:.95rem">build!</span>
-                </article>
+                </div>
+
+                <div class="filter-status" id="filterStatus" aria-live="polite">
+                    <span>FILTER / <span id="filterName"></span></span>
+                    <button type="button" id="clearFilter">CLEAR ×</button>
+                </div>
+
+                <div class="skill-readout" id="skillReadout" aria-live="polite">
+                    <span class="skill-readout-name">Toolbox / 12 skills</span>
+                    <p class="skill-readout-desc">Hover a skill to see what it's for. Click one to filter the projects below.</p>
+                </div>
             </div>
 
-            <p class="hand rv" style="text-align:center;margin-top:10px">featured projects, pinned to the board</p>
+            <div class="projects-col">
+                <div class="section-head reveal">
+                    <h2>Selected work</h2>
+                    <span class="meta">03 projects</span>
+                </div>
+                <p class="project-note meta reveal">featured projects, pinned to the board</p>
 
-            <div class="cols">
-                <article class="paper proj-card rv" style="--p:#fff;--rot:-1.5deg">
-                    <span class="tape"></span>
-                    <span class="sticker" style="position:absolute;right:-16px;top:-22px;--s:72px;--c:var(--pink);color:#fff;font-size:.9rem">AI / CV</span>
-                    <h2 style="color:var(--blue)">AI Attendance System</h2>
-                    <p>Real-time facial detection and recognition attendance platform built on a client-server architecture. Uses OpenCV (Haar Cascade &amp; facial encodings) with Flask REST APIs, a Streamlit dashboard for teachers and admins, and PostgreSQL with time-bound edit logs.</p>
-                    <div class="skill-tags">
-                        <span class="tag sm" style="--c:var(--yellow)">Python</span>
-                        <span class="tag sm" style="--c:var(--teal)">OpenCV</span>
-                        <span class="tag sm" style="--c:#ffc2dc">Flask</span>
-                        <span class="tag sm" style="--c:var(--orange)">Streamlit</span>
-                        <span class="tag sm" style="--c:var(--cream)">PostgreSQL</span>
-                    </div>
-                </article>
+                <ul class="project-list reveal">
+                    <li class="project-row" data-skills="python opencv flask streamlit postgresql sql rest vision">
+                        <button class="project-trigger" type="button" data-dialog="project-ai" data-preview="ai" data-cursor="VIEW">
+                            <span class="project-no">01</span>
+                            <span class="project-title">AI Attendance System</span>
+                            <span class="project-type">AI / CV</span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </button>
+                    </li>
+                    <li class="project-row" data-skills="html5 css3 javascript fullstack rest">
+                        <button class="project-trigger" type="button" data-dialog="project-roots" data-preview="roots" data-cursor="VIEW">
+                            <span class="project-no">02</span>
+                            <span class="project-title">Reliable Roots</span>
+                            <span class="project-type">Web</span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </button>
+                    </li>
+                    <li class="project-row" data-skills="html5 css3 javascript svg">
+                        <button class="project-trigger" type="button" data-dialog="project-scrapbook" data-preview="scrapbook" data-cursor="VIEW">
+                            <span class="project-no">03</span>
+                            <span class="project-title">Scrapbook Portfolio</span>
+                            <span class="project-type">Live!</span>
+                            <span class="project-arrow" aria-hidden="true">↗</span>
+                        </button>
+                    </li>
+                </ul>
 
-                <article class="paper notebook proj-card rv" style="--rot:1.5deg">
-                    <span class="tape" style="--tr:4deg"></span>
-                    <span class="sticker" style="position:absolute;right:-16px;top:-22px;--s:72px;--c:var(--teal);font-size:.95rem">Web</span>
-                    <h2 style="color:var(--pink)">Reliable Roots</h2>
-                    <p>Home-services booking website connecting households with trusted local service providers, focused on simple service discovery, clean UI, and smooth booking workflows.</p>
-                    <div class="skill-tags">
-                        <span class="tag sm" style="--c:var(--yellow)">HTML5</span>
-                        <span class="tag sm" style="--c:var(--teal)">CSS3</span>
-                        <span class="tag sm" style="--c:#ffc2dc">JavaScript</span>
-                        <span class="tag sm" style="--c:var(--orange)">Web App</span>
-                    </div>
-                </article>
-
-                <article class="paper torn proj-card rv" style="--p:#ffe4f0;--rot:-1deg">
-                    <span class="sticker" style="position:absolute;right:10px;top:-12px;--s:72px;--c:var(--orange);font-size:.95rem">Live!</span>
-                    <h2 style="color:var(--orange)">Scrapbook Portfolio</h2>
-                    <p>This very website—a retro-pop, hand-crafted multi-page personal portfolio with a custom cosmic night-sky SVG backdrop, scroll-animated dotted timeline, and zero external frameworks.</p>
-                    <div class="skill-tags">
-                        <span class="tag sm" style="--c:var(--yellow)">HTML5</span>
-                        <span class="tag sm" style="--c:var(--teal)">CSS3</span>
-                        <span class="tag sm" style="--c:#fff">Vanilla JS</span>
-                        <span class="tag sm" style="--c:var(--cream)">SVG</span>
-                    </div>
-                </article>
-            </div>
-
-            <div class="rv" style="text-align:center;margin-top:46px;display:flex;gap:18px;flex-wrap:wrap;justify-content:center">
-                <a class="btn" href="https://github.com/justinsaju1" target="_blank" rel="noopener noreferrer">See more on GitHub</a>
-                <a class="btn" href="contact.html" style="background:var(--teal);color:var(--ink)">Let's collaborate</a>
+                <div class="cta-row reveal">
+                    <a class="btn" href="https://github.com/justinsaju1" target="_blank" rel="noopener noreferrer">See more on GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+                    <a class="btn solid" href="contact.html">Let's collaborate <span class="arrow" aria-hidden="true">↗</span></a>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer class="wrap" style="text-align:center;padding:20px 0 40px">
-        <span class="hand">made with glue, tape &amp; code</span>
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <span>Turning ideas into digital experiences.</span>
+            <a href="index.html">JUSTIN / KOCHI, IN</a>
+            <a href="#">BACK TO TOP ↑</a>
+        </div>
     </footer>
+
+    <div class="project-preview" aria-hidden="true"></div>
+
+    <dialog class="project-dialog" id="project-ai" aria-labelledby="project-ai-title">
+        <div class="dialog-inner">
+            <div class="dialog-top">
+                <span class="meta">PROJECT 01 / 03 <span class="dot"></span> AI / CV</span>
+                <button class="dialog-close" type="button" data-close>Close <span aria-hidden="true">×</span></button>
+            </div>
+            <h2 class="dialog-title" id="project-ai-title">AI Attendance System</h2>
+            <p class="dialog-lede">Real-time facial detection and recognition attendance platform built on a client-server architecture.</p>
+            <div class="dialog-visual" data-visual="ai"></div>
+            <div class="dialog-grid">
+                <dl class="dialog-meta">
+                    <div><dt>Type</dt><dd>AI / Computer Vision</dd></div>
+                    <div><dt>Role</dt><dd>Developer</dd></div>
+                    <div><dt>Stack</dt><dd>Python · OpenCV · Flask · Streamlit · PostgreSQL</dd></div>
+                    <div><dt>Status</dt><dd>Personal project</dd></div>
+                </dl>
+                <div class="dialog-body">
+                    <h3>Overview</h3>
+                    <p>Uses OpenCV (Haar Cascade &amp; facial encodings) with Flask REST APIs, a Streamlit dashboard for teachers and admins, and PostgreSQL with time-bound edit logs.</p>
+                    <ul class="dialog-highlights">
+                        <li>Face detection and recognition pipeline built with OpenCV and facial encodings.</li>
+                        <li>Flask REST APIs connecting the recognition client, the dashboard and the database.</li>
+                        <li>Streamlit dashboard backed by PostgreSQL, including time-bound edit logs.</li>
+                    </ul>
+                    <div class="dialog-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">OpenCV</span>
+                        <span class="tag">Flask</span>
+                        <span class="tag">Streamlit</span>
+                        <span class="tag">PostgreSQL</span>
+                    </div>
+                    <div class="dialog-links">
+                        <a class="btn" href="https://github.com/justinsaju1" target="_blank" rel="noopener noreferrer">GitHub profile <span class="arrow" aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="project-dialog" id="project-roots" aria-labelledby="project-roots-title">
+        <div class="dialog-inner">
+            <div class="dialog-top">
+                <span class="meta">PROJECT 02 / 03 <span class="dot"></span> WEB</span>
+                <button class="dialog-close" type="button" data-close>Close <span aria-hidden="true">×</span></button>
+            </div>
+            <h2 class="dialog-title" id="project-roots-title">Reliable Roots</h2>
+            <p class="dialog-lede">Home-services booking website connecting households with trusted local service providers.</p>
+            <div class="dialog-visual" data-visual="roots"></div>
+            <div class="dialog-grid">
+                <dl class="dialog-meta">
+                    <div><dt>Type</dt><dd>Web App</dd></div>
+                    <div><dt>Role</dt><dd>Developer</dd></div>
+                    <div><dt>Stack</dt><dd>HTML5 · CSS3 · JavaScript</dd></div>
+                    <div><dt>Status</dt><dd>Personal project</dd></div>
+                </dl>
+                <div class="dialog-body">
+                    <h3>Overview</h3>
+                    <p>Focused on simple service discovery, clean UI, and smooth booking workflows.</p>
+                    <ul class="dialog-highlights">
+                        <li>Service discovery connecting households with local providers.</li>
+                        <li>Clean, responsive interface built with vanilla web technologies.</li>
+                        <li>Booking flow designed to stay short and frictionless.</li>
+                    </ul>
+                    <div class="dialog-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Web App</span>
+                    </div>
+                    <div class="dialog-links">
+                        <a class="btn" href="https://github.com/justinsaju1" target="_blank" rel="noopener noreferrer">GitHub profile <span class="arrow" aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="project-dialog" id="project-scrapbook" aria-labelledby="project-scrapbook-title">
+        <div class="dialog-inner">
+            <div class="dialog-top">
+                <span class="meta">PROJECT 03 / 03 <span class="dot"></span> LIVE!</span>
+                <button class="dialog-close" type="button" data-close>Close <span aria-hidden="true">×</span></button>
+            </div>
+            <h2 class="dialog-title" id="project-scrapbook-title">Scrapbook Portfolio</h2>
+            <p class="dialog-lede">This very website — an editorial, interactive portfolio built from scratch.</p>
+            <div class="dialog-visual" data-visual="scrapbook"></div>
+            <div class="dialog-grid">
+                <dl class="dialog-meta">
+                    <div><dt>Type</dt><dd>Personal Portfolio</dd></div>
+                    <div><dt>Role</dt><dd>Designer &amp; Developer</dd></div>
+                    <div><dt>Stack</dt><dd>HTML5 · CSS3 · Vanilla JS · SVG</dd></div>
+                    <div><dt>Status</dt><dd>Live</dd></div>
+                </dl>
+                <div class="dialog-body">
+                    <h3>Overview</h3>
+                    <p>A hand-crafted, multi-page personal portfolio with a dark editorial design system, custom motion, and zero external frameworks.</p>
+                    <ul class="dialog-highlights">
+                        <li>Project detail overlays and a filterable skill wall.</li>
+                        <li>Draggable Off Screen strip, custom cursor and page transitions.</li>
+                        <li>Built with vanilla HTML, CSS, JavaScript and inline SVG.</li>
+                    </ul>
+                    <div class="dialog-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">Vanilla JS</span>
+                        <span class="tag">SVG</span>
+                    </div>
+                    <div class="dialog-links">
+                        <a class="btn" href="https://github.com/justinsaju1" target="_blank" rel="noopener noreferrer">GitHub profile <span class="arrow" aria-hidden="true">↗</span></a>
+                        <a class="btn solid" href="contact.html">Say hi <span class="arrow" aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </dialog>
 
     <script src="js/main.js"></script>
 </body>

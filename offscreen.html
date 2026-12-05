@@ -6,74 +6,110 @@
     <title>Off Screen · Justin</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Caveat+Brush&family=DM+Sans:wght@400;600&display=swap">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <div class="page-wipe" aria-hidden="true"><span class="page-wipe-label">JUSTIN®</span></div>
     <header id="nav"></header>
 
     <main>
-        <section class="pg wrap">
-            <i data-d="heart" style="--x:4%;--y:1%;--s:56px;--c:var(--pink);--r:0deg"></i>
-            <i data-d="smile" style="--x:88%;--y:30%;--s:70px;--c:var(--yellow);--r:10deg"></i>
+        <section class="page-head wrap">
+            <div class="page-meta">
+                <p class="meta">03 / OFF SCREEN</p>
+                <p class="meta">LIFE OUTSIDE THE LAPTOP</p>
+            </div>
+            <h1 class="page-title">LIFE HAPPENS OFF SCREEN!</h1>
+            <p class="page-lede">The people, the moments and the words I keep around.</p>
+        </section>
 
-            <h1 class="big">LIFE HAPPENS OFF SCREEN!</h1>
-
-            <div class="cols">
-                <div class="rv" style="display:grid;gap:30px;margin-top:20px">
-                    <div class="bubble" style="--rot:-2deg">Independence comes through competence.</div>
-                    <div class="bubble" style="--c:var(--pink);--rot:2deg">It's okay not to have everything figured out.</div>
-                </div>
-
-                <figure class="polaroid rv" style="--rot:4deg">
-                    <span class="tape"></span>
+        <section class="offscreen-block wrap">
+            <div class="section-head">
+                <h2>In pictures</h2>
+                <span class="meta">03 photos</span>
+            </div>
+            <div class="photo-grid">
+                <figure class="photo-card reveal">
                     <img src="images/football.jpg" alt="Brazil football collage" style="object-position:center 45%">
                     <figcaption>football = happiness</figcaption>
                 </figure>
-
-                <div class="paper notebook rv" style="--rot:-2deg">
-                    <h2 style="color:var(--teal)">On repeat</h2>
-                    <p>Football, music, books, movies, travel, friends and family.</p>
-                </div>
-            </div>
-
-            <div class="cols">
-                <div class="paper torn rv" style="--p:var(--yellow);--rot:1deg">
-                    <h2>Mahatma Gandhi</h2>
-                    <p>Non-violence and kindness.</p>
-                </div>
-
-                <div class="paper torn rv" style="--p:var(--teal);--rot:-1.5deg">
-                    <h2>Satya Nadella</h2>
-                    <p>Learning and adapting.</p>
-                </div>
-
-                <div class="paper torn rv" style="--p:#ffc2dc;--rot:1.5deg">
-                    <h2>Elon Musk</h2>
-                    <p>Ambition, experimentation and big technological ideas.</p>
-                </div>
-            </div>
-
-            <p class="hand rv" style="text-align:center">my inspirations, pinned to the wall</p>
-
-            <div class="cols">
-                <figure class="polaroid rv" style="--rot:-3deg">
-                    <span class="tape"></span>
-                    <img src="images/friends.jpg" alt="Justin with friends" style="aspect-ratio:4/3;object-position:center">
+                <figure class="photo-card reveal">
+                    <img src="images/friends.jpg" alt="Justin with friends">
                     <figcaption>the people</figcaption>
                 </figure>
-
-                <figure class="polaroid rv" style="--rot:2deg">
-                    <span class="tape"></span>
-                    <img src="images/memory.jpg" alt="Group memory photo in front of the arch" style="aspect-ratio:4/3;object-position:center">
+                <figure class="photo-card reveal">
+                    <img src="images/memory.jpg" alt="Group memory photo in front of the arch">
                     <figcaption>good day</figcaption>
                 </figure>
             </div>
         </section>
+
+        <section class="offscreen-block wrap">
+            <div class="section-head">
+                <h2>In words</h2>
+                <span class="meta">06 notes</span>
+            </div>
+            <div class="words-grid">
+                <article class="word-card span-7 reveal">
+                    <span class="word-no">01</span>
+                    <p class="word-quote">Independence comes through competence.</p>
+                    <span class="word-foot">On life</span>
+                </article>
+
+                <article class="word-card span-5 reveal">
+                    <span class="word-no">02</span>
+                    <div>
+                        <h3>What's Keeping Me Inspired</h3>
+                        <p>The beautiful game, timeless music, captivating stories, and new adventures.</p>
+                    </div>
+                    <span class="word-foot">Off screen</span>
+                </article>
+
+                <article class="word-card span-12 reveal">
+                    <span class="word-no">03</span>
+                    <p class="word-quote">It's okay not to have everything figured out.</p>
+                    <span class="word-foot">On life</span>
+                </article>
+
+                <p class="words-note meta reveal">my inspirations, pinned to the wall</p>
+
+                <article class="word-card span-4 reveal">
+                    <span class="word-no">04</span>
+                    <div>
+                        <h3>Mahatma Gandhi</h3>
+                        <p>Choosing compassion over conflict, and kindness over everything.</p>
+                    </div>
+                    <span class="word-foot">Inspiration</span>
+                </article>
+
+                <article class="word-card span-4 reveal">
+                    <span class="word-no">05</span>
+                    <div>
+                        <h3>Satya Nadella</h3>
+                        <p>Embracing curiosity, continuous learning, and the courage to evolve.</p>
+                    </div>
+                    <span class="word-foot">Inspiration</span>
+                </article>
+
+                <article class="word-card span-4 reveal">
+                    <span class="word-no">06</span>
+                    <div>
+                        <h3>Elon Musk</h3>
+                        <p>Passionate about experimenting, building, and exploring what's possible.</p>
+                    </div>
+                    <span class="word-foot">Inspiration</span>
+                </article>
+            </div>
+        </section>
     </main>
 
-    <footer class="wrap" style="text-align:center;padding:20px 0 40px">
-        <span class="hand">made with glue, tape &amp; code</span>
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <span>Turning ideas into digital experiences.</span>
+            <a href="index.html">JUSTIN / KOCHI, IN</a>
+            <a href="#">BACK TO TOP ↑</a>
+        </div>
     </footer>
 
     <script src="js/main.js"></script>
